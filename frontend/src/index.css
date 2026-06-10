@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply m-0 p-0 bg-[#030712] min-h-screen text-slate-100 antialiased overflow-x-hidden selection:bg-[#00FFCC]/20;
+  }
+}
+
+/* Platform-Independent Background Mesh Architecture */
+.canvas-ambient-mesh {
+  background: 
+    radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.08) 0%, rgba(139, 92, 246, 0.02) 40%, transparent 70%),
+    radial-gradient(circle at 15% 85%, rgba(0, 255, 204, 0.05) 0%, rgba(0, 255, 204, 0.01) 45%, transparent 70%),
+    #030712;
+}
+
+/* 44px x 44px Uniform Geometric Coordinate Grid */
+.canvas-grid-matrix {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
